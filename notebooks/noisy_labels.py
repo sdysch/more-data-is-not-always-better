@@ -49,7 +49,7 @@ sns.lineplot(
 )
 ax.axhline(baseline_accuracy, color='black', linestyle='--', label='Clean data only')
 ax.set_xscale('log')
-ax.set_xlabel('Number of mislabeled samples added')
+ax.set_xlabel('Samples added from noisy source')
 ax.set_ylabel('Test accuracy (%)')
 ax.grid(True, alpha=0.3)
 ax.legend()
